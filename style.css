@@ -1,0 +1,79 @@
+body {
+  background-color: yellow;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+h1 {
+  text-align: center;
+  font-weight: bold;
+  color: blue;
+  text-decoration: underline;
+  font-size: 20px;
+}
+
+.image {
+  text-align: center;
+  opacity:1;
+}
+
+
+.layout {
+  display: flex;
+  align-items: flex-start;
+  width: 90%;
+  margin: 20px auto;
+  gap: 10px;
+}
+
+
+.left-panel {
+  width: 25%;
+}
+
+.Exams,
+.Events,
+.Announcements {
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1.5px solid black;
+}
+
+.Exams {
+  background-color: pink;
+}
+
+.Events {
+  background-color: #ffffff;
+}
+
+.Announcements {
+  background-color: #85713a;
+  color: white;
+}
+
+.Exams h3,
+.Events h3,
+.Announcements h3 {
+  text-decoration: underline;
+  font-size: 15px;
+}
+
+
+.Main {
+  width: 75%;
+  padding: 10px;
+  border: 2px solid black;
+}
+
+.Main h3 {
+  text-align: center;
+  color: red;
+  text-decoration: underline;
+  font-size: 19px;
+}
+
+.Main ul {
+  font-size: 16px;
+}
